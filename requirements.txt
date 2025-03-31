@@ -1,0 +1,12 @@
+faiss-cpu==1.7.4
+fastapi==0.104.1
+uvicorn==0.23.2
+numpy==1.24.3
+sentence-transformers==2.2.2
+pydantic==2.4.2
+python-dotenv==1.0.0
+tqdm==4.66.1
+datasets==2.14.5
+PyGithub==1.59.1
+requests==2.31.0
+beautifulsoup4==4.12.2 

@@ -1,0 +1,7 @@
+[console_scripts]
+mcp-download = mcp_server.download_move_files:main
+mcp-index = mcp_server.index_move_files:main
+mcp-query = mcp_server.query_vector_store:main
+mcp-rag = mcp_server.rag_integration:main
+mcp-search-index = mcp_server.search_and_index:main
+mcp-server = mcp_server.main:main
