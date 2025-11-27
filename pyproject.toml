@@ -3,7 +3,7 @@ requires = ["setuptools>=42", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-server"
+name = "iflow-mcp_sui-mcp-server"
 version = "0.1.0"
 description = "MCP RAG Server with FAISS vector database for Move files"
 readme = "README.md"
@@ -28,6 +28,7 @@ dependencies = [
 ]
 
 [project.scripts]
+sui-mcp-server = "simple_mcp_server:main"
 mcp-server = "mcp_server.main:main"
 mcp-download = "mcp_server.download_move_files:main"
 mcp-index = "mcp_server.index_move_files:main"
